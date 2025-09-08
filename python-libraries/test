@@ -1,0 +1,7 @@
+import requests
+
+url = 'http://apis.data.go.kr/B553530/GHG_LIST_03/GHG_LIST_03_01_VIEW'
+params ={'serviceKey' : '서비스키', 'pageNo' : '1', 'numOfRows' : '10', 'apiType' : 'XML', 'q1' : '2018', 'q2' : 'CO2' }
+
+response = requests.get(url, params=params)
+print(response.content)
